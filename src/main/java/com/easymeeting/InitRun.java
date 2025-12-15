@@ -44,7 +44,7 @@ public class InitRun implements ApplicationRunner {
             new Thread(() -> {
                 messageHandler.listenMessage();
             }).start();
-            logger.error("服务启动成功，可以开始愉快的开发了");
+            logger.debug("服务启动成功，可以开始愉快的开发了");
         } catch (SQLException e) {
             logger.error("数据库配置错误，请检查数据库配置");
         } catch (Exception e) {
